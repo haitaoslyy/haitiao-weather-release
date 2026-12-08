@@ -1,6 +1,6 @@
 {
   "versionCode": 14,
   "versionName": "2.3.0",
-  "apkUrl": "https://github.com/haitaoslyy/haitiao-weather-release/releases/download/v2.3.0/haitiao-weather-v2.3.0.apk",
+  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.3.0.apk?ref=main",
   "note": "v2.3.0：监控功能 30 天试用，到期后可支付 ¥98 使用微信/支付宝收款码并凭机器码离线注册码解锁；预警条件移至监控页，风力/浪高/降雨可调；弹窗、通知声音、通知震动可分别开关；设置页改为关于；地图默认列出全部国内岛屿并按距离排序；主页标题只保留点号前名称。应用内更新源已迁移到 GitHub。"
 }
