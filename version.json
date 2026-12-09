@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.4.9",
-  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.4.9.apk?ref=main",
-  "note": "v2.4.9：关于页「检查更新」下方新增带书本图标的「使用说明」，点击可查看与 Windy 同源的数据、近 15 天出海预判、指定日期实时监控等核心特点及三步上手；首次启动默认钓点改为灵山岛（青岛）；监控页「预警区设置」绿 / 黄 / 红三色块校准为正色，红色改为正红大红且数字改白字。同时包含 v2.4.8：微信收款码更换为新图片，解锁弹窗与监控付费页仅保留微信支付，移除支付宝入口。整机 30 天全功能试用，到期后 ¥58 一次性解锁。"
+  "versionCode": 25,
+  "versionName": "2.5.0",
+  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.5.0.apk?ref=main",
+  "note": "v2.5.0：关于页移除「使用说明」按钮，把精简后的功能说明合并进「核心功能」，按 6 条分条列出，并把「三步上手」的 3 条操作也列进核心功能；「近一月」点选日期后的弹窗改为与系统一致的圆角卡片：日期大标题与潮汐徽章、等级条与触发原因、风力/浪高/降水三张指标卡、潮汐行与关闭按钮，比原来的纯文字弹窗更清晰。同时包含 v2.4.9：首次启动默认钓点灵山岛、预警区三色校准为正色。整机 30 天全功能试用，到期后 ¥58 一次性解锁。"
 }
