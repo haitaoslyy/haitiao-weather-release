@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "2.5.0",
-  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.5.0.apk?ref=main",
-  "note": "v2.5.0：关于页移除「使用说明」按钮，把精简后的功能说明合并进「核心功能」，按 6 条分条列出，并把「三步上手」的 3 条操作也列进核心功能；「近一月」点选日期后的弹窗改为与系统一致的圆角卡片：日期大标题与潮汐徽章、等级条与触发原因、风力/浪高/降水三张指标卡、潮汐行与关闭按钮，比原来的纯文字弹窗更清晰。同时包含 v2.4.9：首次启动默认钓点灵山岛、预警区三色校准为正色。整机 30 天全功能试用，到期后 ¥58 一次性解锁。"
+  "versionCode": 26,
+  "versionName": "2.6.0",
+  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.6.0.apk?ref=main",
+  "note": "v2.6.0：新增「近一周」页的「潮汐表」Tab（位于逐项指标与海况详表之间）——青色潮位曲线与渐变填充、高低潮红绿点带时刻、右侧潮高刻度、0/6/12/18/24 时时间轴；选中今天时显示当前时刻气泡（时刻·潮高·涨落速度）；下方四格信息（最高潮/最低潮/潮差/基准）与高低潮事件列表。同时修正农历月末两日（廿九、三十）的潮型判定：晦日紧邻朔日，此前被误判为「中潮·平汛」，现归入「大潮·活汛」，月历徽章与潮汐表日期行同步生效。"
 }
