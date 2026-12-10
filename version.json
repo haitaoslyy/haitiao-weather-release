@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "2.6.0",
-  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.6.0.apk?ref=main",
-  "note": "v2.6.0：新增「近一周」页的「潮汐表」Tab（位于逐项指标与海况详表之间）——青色潮位曲线与渐变填充、高低潮红绿点带时刻、右侧潮高刻度、0/6/12/18/24 时时间轴；选中今天时显示当前时刻气泡（时刻·潮高·涨落速度）；下方四格信息（最高潮/最低潮/潮差/基准）与高低潮事件列表。同时修正农历月末两日（廿九、三十）的潮型判定：晦日紧邻朔日，此前被误判为「中潮·平汛」，现归入「大潮·活汛」，月历徽章与潮汐表日期行同步生效。"
+  "versionCode": 29,
+  "versionName": "2.7.0",
+  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.7.0.apk?ref=main",
+  "note": "v2.7.0：风、浪拆成两张独立趋势图——风力图（0~8 级，橙色风力曲线 + 浅橙阵风虚线）、浪高图（绿色浪高 + 浅蓝涌浪虚线），两条阈值虚线（风力绿虚线标绿区上界、浪高蓝细虚线标绿区上界）随预警设置实时生效。风力图顶部新增降水图标条：云朵=不下雨，云+1/2/3 滴=小雨/中雨/大雨，与曲线共用同一时间坐标、每 2 小时一格。同时统一气温、气压等各图时间轴为 0/6/12/18/24 时。"
 }
