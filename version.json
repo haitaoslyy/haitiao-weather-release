@@ -1,6 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "2.7.0",
-  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.7.0.apk?ref=main",
-  "note": "v2.7.0：风、浪拆成两张独立趋势图——风力图（0~8 级，橙色风力曲线 + 浅橙阵风虚线）、浪高图（绿色浪高 + 浅蓝涌浪虚线），两条阈值虚线（风力绿虚线标绿区上界、浪高蓝细虚线标绿区上界）随预警设置实时生效。风力图顶部新增降水图标条：云朵=不下雨，云+1/2/3 滴=小雨/中雨/大雨，与曲线共用同一时间坐标、每 2 小时一格。同时统一气温、气压等各图时间轴为 0/6/12/18/24 时。"
+  "versionCode": 30,
+  "versionName": "2.7.1",
+  "apkUrl": "https://api.github.com/repos/haitaoslyy/haitiao-weather-release/contents/haitiao-weather-v2.7.1.apk?ref=main",
+  "size": 7895872,
+  "mirrors": [
+    "https://cdn.jsdelivr.net/gh/haitaoslyy/haitiao-weather-release@main/haitiao-weather-v2.7.1.apk",
+    "https://raw.githubusercontent.com/haitaoslyy/haitiao-weather-release/main/haitiao-weather-v2.7.1.apk"
+  ],
+  "note": "v2.7.1 修好了「点下载一直卡在下载中、最后什么都没下来」：下载过程显示实时百分比，支持断点续传（中断后再点会接着下），不再因为整体超时把还在传输的下载杀掉；下载前自动在多条线路里测速选最快的一条，下完先校验完整性再安装；失败会弹窗说明原因并提供「重试 / 浏览器下载」。启动发现新版本也改为先询问再下载，不再后台偷跑 8MB。"
 }
